@@ -1,0 +1,34 @@
+{
+  "name": "personal-blog-animasi",
+  "version": "1.0.0",
+  "description": "Blog personal dengan animasi modern",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "deploy": "gh-pages -d out",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next build && next export"
+  },
+  "keywords": [
+    "blog",
+    "animasi",
+    "react",
+    "nextjs"
+  ],
+  "author": "Nama Kamu",
+  "license": "MIT",
+  "dependencies": {
+    "framer-motion": "^10.18.0",
+    "next": "^15.5.5",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.0.0",
+    "gh-pages": "^6.3.0",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^3.0.0"
+  }
+}
