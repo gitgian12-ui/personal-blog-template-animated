@@ -1,9 +1,7 @@
 /** @type {import('next').NextConfig} */
-const NextConfig = {
-  output: 'export',
-  images: { unoptimized: true},
-  basePath: '/personal-blog-template-animated',
-  assetPrefix: '/personal-blog-template-animated'
-}
+const nextConfig = {
+  output: 'export',        // <== penting: bikin folder 'out'
+  images: { unoptimized: true },
+};
 
-module.exports = NextConfig;
+export default nextConfig;
